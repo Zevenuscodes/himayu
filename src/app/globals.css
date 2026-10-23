@@ -5,6 +5,26 @@
   --font-serif: var(--font-playfair);
 }
 
+:root {
+  --brand-green: #4a7c59;
+  --brand-green-dark: #2f5440;
+  --brand-gold: #c8a87a;
+  --brand-gold-dark: #a8824f;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, var(--brand-green) 0%, var(--brand-green-dark) 100%);
+}
+
+.brand-gradient-radial {
+  background: radial-gradient(circle at 30% 20%, var(--brand-gold) 0%, transparent 60%),
+    linear-gradient(135deg, var(--brand-green) 0%, var(--brand-green-dark) 100%);
+}
+
+.gold-ring {
+  box-shadow: 0 8px 24px -8px rgba(74, 124, 89, 0.45), 0 0 0 1px rgba(200, 168, 122, 0.25) inset;
+}
+
 * {
   box-sizing: border-box;
 }

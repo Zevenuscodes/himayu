@@ -65,20 +65,21 @@ export default async function HomePage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />
       <NewLaunchPopup />
       {/* Hero */}
-      <section className="relative min-h-screen flex items-center bg-gradient-to-br from-[#f5f0e8] via-[#eef5ec] to-[#f5f0e8]">
+      <section className="relative min-h-screen flex items-center bg-gradient-to-br from-[#f5f0e8] via-[#eef5ec] to-[#f6ead9]">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <div className="absolute -top-20 -right-20 w-96 h-96 bg-[#4a7c59]/10 rounded-full blur-3xl" />
-          <div className="absolute bottom-0 -left-20 w-80 h-80 bg-[#c8a87a]/10 rounded-full blur-3xl" />
+          <div className="absolute -top-20 -right-20 w-96 h-96 bg-[#4a7c59]/15 rounded-full blur-3xl" />
+          <div className="absolute bottom-0 -left-20 w-80 h-80 bg-[#c8a87a]/20 rounded-full blur-3xl" />
+          <div className="absolute top-1/3 left-1/2 w-64 h-64 bg-[#c8a87a]/10 rounded-full blur-3xl" />
         </div>
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
           <div>
-            <span className="inline-flex items-center gap-2 bg-[#4a7c59]/10 text-[#4a7c59] text-sm font-medium px-4 py-1.5 rounded-full mb-6">
+            <span className="inline-flex items-center gap-2 brand-gradient text-white text-sm font-medium px-4 py-1.5 rounded-full mb-6 shadow-md shadow-[#4a7c59]/25">
               <Leaf className="w-3.5 h-3.5" /> GMP Certified Ayurvedic Medicines
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-[#1e1e1e] leading-[1.1] tracking-tight">
               Nature&apos;s Cure<br />
-              <span className="text-[#4a7c59]">for Your Health</span>
+              <span className="bg-gradient-to-r from-[#4a7c59] via-[#5a9470] to-[#a8824f] bg-clip-text text-transparent">for Your Health</span>
             </h1>
             <p className="mt-6 text-lg text-[#666] leading-relaxed max-w-md">
               Transforming Ayurvedic wisdom into trusted wellness brands — classical formulas,
@@ -87,7 +88,7 @@ export default async function HomePage() {
             <div className="flex flex-wrap gap-4 mt-10">
               <Link
                 href="/products"
-                className="px-8 py-3.5 bg-[#4a7c59] text-white rounded-full font-medium hover:bg-[#3a6347] transition-colors shadow-lg shadow-[#4a7c59]/20"
+                className="px-8 py-3.5 brand-gradient gold-ring text-white rounded-full font-medium hover:brightness-110 transition-all"
               >
                 Shop Now
               </Link>
@@ -101,7 +102,7 @@ export default async function HomePage() {
             <div className="flex gap-6 sm:gap-8 mt-10 sm:mt-12">
               {[['2K+', 'Happy Patients'], ['20+', 'Products'], ['100%', 'Natural']].map(([num, label]) => (
                 <div key={label}>
-                  <p className="text-2xl font-bold text-[#2c2c2c]">{num}</p>
+                  <p className="text-2xl font-bold bg-gradient-to-r from-[#4a7c59] to-[#a8824f] bg-clip-text text-transparent">{num}</p>
                   <p className="text-xs text-[#888] mt-0.5">{label}</p>
                 </div>
               ))}
@@ -137,16 +138,17 @@ export default async function HomePage() {
       </section>
 
       {/* Values */}
-      <section id="about" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <section id="about" className="relative bg-gradient-to-b from-[#f6ead9]/60 via-transparent to-transparent max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 rounded-3xl">
         <div className="text-center mb-14">
-          <h2 className="text-3xl sm:text-4xl font-bold text-[#2c2c2c]">Why Himayu Care?</h2>
+          <span className="inline-block text-xs font-semibold tracking-widest uppercase text-[#a8824f] mb-3">Our Promise</span>
+          <h2 className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-[#2c2c2c] to-[#4a7c59] bg-clip-text text-transparent">Why Himayu Care?</h2>
           <p className="mt-3 text-[#888] max-w-lg mx-auto">Pure Ayurveda. Trusted Quality. — Authentic formulations backed by GMP-certified manufacturing and a commitment to lasting wellness.</p>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
           {values.map(({ icon: Icon, title, desc }) => (
-            <div key={title} className="bg-[#faf8f3] rounded-2xl p-6 hover:shadow-md transition-shadow border border-[#ede8dc]">
-              <div className="w-11 h-11 bg-[#4a7c59]/10 rounded-xl flex items-center justify-center mb-4">
-                <Icon className="w-5 h-5 text-[#4a7c59]" />
+            <div key={title} className="bg-[#faf8f3] rounded-2xl p-6 hover:shadow-md hover:-translate-y-0.5 hover:border-[#c8a87a]/50 transition-all border border-[#ede8dc]">
+              <div className="w-11 h-11 brand-gradient rounded-xl flex items-center justify-center mb-4 shadow-sm shadow-[#4a7c59]/20">
+                <Icon className="w-5 h-5 text-white" />
               </div>
               <h3 className="font-semibold text-[#2c2c2c] mb-2">{title}</h3>
               <p className="text-sm text-[#888] leading-relaxed">{desc}</p>
@@ -194,7 +196,7 @@ export default async function HomePage() {
 
       {/* CTA Banner */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
-        <div className="bg-[#4a7c59] rounded-2xl sm:rounded-3xl p-8 sm:p-16 text-center text-white relative overflow-hidden">
+        <div className="brand-gradient-radial rounded-2xl sm:rounded-3xl p-8 sm:p-16 text-center text-white relative overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <div className="absolute top-0 left-1/4 w-64 h-64 bg-white rounded-full -translate-y-1/2" />
             <div className="absolute bottom-0 right-1/4 w-48 h-48 bg-white rounded-full translate-y-1/2" />
@@ -206,7 +208,7 @@ export default async function HomePage() {
             </p>
             <Link
               href="/products"
-              className="inline-block px-10 py-3.5 bg-white text-[#4a7c59] rounded-full font-semibold hover:bg-[#f5f0e8] transition-colors"
+              className="inline-block px-10 py-3.5 bg-white text-[#4a7c59] rounded-full font-semibold hover:bg-[#f5f0e8] transition-colors shadow-lg shadow-black/10"
             >
               Explore Products
             </Link>
