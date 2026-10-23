@@ -31,6 +31,9 @@ export default function Footer() {
               <a href="tel:+919084840983" className="flex items-center gap-2 hover:text-[#7ab897] transition-colors">
                 <Phone className="w-3.5 h-3.5" /> +91 90848 40983
               </a>
+              <a href="tel:+918439279397" className="flex items-center gap-2 hover:text-[#7ab897] transition-colors">
+                <Phone className="w-3.5 h-3.5" /> +91 84392 79397
+              </a>
               <a href="mailto:himayucare@gmail.com" className="flex items-center gap-2 hover:text-[#7ab897] transition-colors">
                 <Mail className="w-3.5 h-3.5" /> himayucare@gmail.com
               </a>
