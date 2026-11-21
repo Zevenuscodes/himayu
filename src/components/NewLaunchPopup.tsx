@@ -7,6 +7,14 @@ import { X, Sparkles } from 'lucide-react';
 
 const launches = [
   {
+    name: 'Himayu Shilajeet Capsule',
+    subtitle: '45 Capsules · Pure Himalayan Shilajeet',
+    desc: 'Strength, stamina & immunity booster — our boldest launch yet.',
+    image: '/shilajeet.jpg',
+    link: '/medicines/shilajeet-capsule',
+    newest: true,
+  },
+  {
     name: 'Himayu Neurojoint Care',
     subtitle: '60 Capsules · Ayurvedic Proprietary',
     desc: 'For arthritis, joint pain, paralysis, neuropathic pain, cervical & lumbar spondylosis.',
@@ -58,9 +66,37 @@ export default function NewLaunchPopup() {
           </button>
         </div>
 
-        {/* Products */}
+        {/* Newest launch — bold feature banner */}
+        {launches.filter((p) => p.newest).map((p) => (
+          <div
+            key={p.name}
+            className="relative bg-gradient-to-r from-[#1a0f00] via-[#3d1a00] to-[#1a0f00] px-4 sm:px-6 py-5 sm:py-6 flex flex-col sm:flex-row items-center gap-4 sm:gap-6 overflow-hidden"
+          >
+            <div className="absolute -top-10 -right-10 w-40 h-40 bg-[#ff6b00]/30 rounded-full blur-3xl pointer-events-none" />
+            <div className="relative w-24 h-24 sm:w-32 sm:h-32 flex-shrink-0">
+              <Image src={p.image} alt={p.name} fill className="object-contain drop-shadow-lg" />
+            </div>
+            <div className="relative flex-1 text-center sm:text-left">
+              <span className="inline-block bg-gradient-to-r from-[#ff6b00] to-[#ffb703] text-[#1a0f00] text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wide mb-2">
+                🔥 Newest Launch
+              </span>
+              <p className="font-extrabold text-white text-lg leading-snug">{p.name}</p>
+              <p className="text-xs text-[#ffb703] font-bold mt-0.5">{p.subtitle}</p>
+              <p className="text-sm text-white/70 mt-1.5 leading-relaxed">{p.desc}</p>
+            </div>
+            <Link
+              href={p.link}
+              onClick={() => setOpen(false)}
+              className="relative flex-shrink-0 bg-gradient-to-r from-[#ff6b00] to-[#ffb703] text-[#1a0f00] text-sm font-extrabold px-6 py-2.5 rounded-full hover:brightness-110 transition-all shadow-lg shadow-[#ff6b00]/30"
+            >
+              Explore Now →
+            </Link>
+          </div>
+        ))}
+
+        {/* Other launches */}
         <div className="grid sm:grid-cols-2 gap-0 divide-y sm:divide-y-0 sm:divide-x divide-[#e8e0d0]">
-          {launches.map((p) => (
+          {launches.filter((p) => !p.newest).map((p) => (
             <div key={p.name} className="p-4 sm:p-6 flex flex-col items-center text-center gap-3 sm:gap-4">
               <div className="relative w-28 h-28 sm:w-36 sm:h-36 flex-shrink-0">
                 <Image
