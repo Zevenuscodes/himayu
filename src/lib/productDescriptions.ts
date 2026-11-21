@@ -534,6 +534,29 @@ const catalogue: { keywords: string[]; info: ProductInfo }[] = [
       category: 'Ayurvedic Proprietary Medicine',
     },
   },
+  {
+    keywords: ['shilajeet', 'shilajit', 'शिलाजीत'],
+    info: {
+      short: 'Pure Himalayan Shilajeet capsule for strength, stamina and vitality.',
+      description:
+        'Himayu Shilajeet Capsule is a proprietary Ayurvedic formulation made from pure Himalayan Shilajeet extract. It helps improve physical strength, stamina and energy, boosts immunity and vitality, supports healthy ageing, and helps manage blood sugar levels.',
+      benefits: [
+        'Improves physical strength, stamina and energy',
+        'Boosts immunity and overall vitality',
+        'Supports anti-ageing',
+        'Helps manage blood sugar levels (diabetes)',
+        'Daily vitality and endurance support',
+      ],
+      ingredients: [
+        { name: 'शिलाजीत सत्व (Shilajeet Extract)', latin: 'Asphaltum punjabianum', quantity: '330mg' },
+        { name: 'Starch Micro Crystalline', quantity: '100mg' },
+        { name: 'Cellulose Powder (Excipient)', quantity: '70mg' },
+      ],
+      form: 'Capsule',
+      netWeight: '45 Capsules',
+      category: 'Ayurvedic Proprietary Formulation',
+    },
+  },
 ];
 
 export function getProductInfo(title: string): ProductInfo | null {

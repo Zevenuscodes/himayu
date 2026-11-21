@@ -916,6 +916,45 @@ The formulation is useful in swelling (शोथ), abdominal colic (शूल), 
     keywords: ['basti kalpa churna', 'बस्ती कल्प चूर्ण', 'himayu basti kalpa', 'basti kalka ayurveda', 'panchakarma churna', 'vata disorder ayurvedic medicine', 'swelling ayurvedic medicine', 'basti kalpa churna price'],
     image: '/bastikalpa.jpeg',
   },
+  {
+    slug: 'shilajeet-capsule',
+    name: 'Himayu Shilajeet Capsule',
+    hindiName: 'शिलाजीत कैप्सूल',
+    tagline: 'Pure Himalayan Shilajeet for Strength, Stamina & Daily Vitality',
+    category: 'Ayurvedic Proprietary Formulation',
+    form: 'Capsule',
+    netWeight: '45 Capsules',
+    description: 'Proprietary Ayurvedic capsule made from pure Himalayan Shilajeet extract — helps improve strength, stamina, immunity and vitality while supporting healthy ageing and blood sugar balance.',
+    longDescription: `Himayu Shilajeet Capsule is a proprietary Ayurvedic formulation made from pure Himalayan Shilajeet (Asphaltum punjabianum) — a mineral-rich resin exuded from the rocks of the Himalayas and revered in Ayurveda as a Rasayana (rejuvenative) for strength, stamina and longevity.
+
+Each 500mg capsule delivers 330mg of concentrated Shilajeet Extract, combined with Starch Micro Crystalline and Cellulose Powder as excipients. Shilajeet is traditionally used to help improve physical strength and energy, boost immunity and bodily vigour, slow the signs of ageing, and support healthy blood sugar levels.
+
+Himayu Shilajeet Capsule is manufactured under GMP-certified conditions to ensure purity, potency and consistency in every batch — marketed by Himayu Care, Dehradun.`,
+    benefits: [
+      'Improves physical strength, stamina and energy',
+      'Boosts immunity and overall vitality (शारीरिक स्फूर्ति)',
+      'Supports anti-ageing and slows age-related decline',
+      'Helps manage blood sugar levels (मधुमेह/डायबिटीज)',
+      'Daily vitality and endurance support',
+      'GMP-certified proprietary Ayurvedic formulation',
+    ],
+    ingredients: [
+      { name: 'शिलाजीत सत्व (Shilajeet Extract)', latin: 'Asphaltum punjabianum', quantity: '330mg' },
+      { name: 'Starch Micro Crystalline', quantity: '100mg' },
+      { name: 'Cellulose Powder (Excipient)', quantity: '70mg' },
+    ],
+    dosage: '1 capsule, 1–2 times daily with milk or water, or as directed by your Ayurvedic physician.',
+    faqs: [
+      { q: 'What is Himayu Shilajeet Capsule used for?', a: 'It is used to improve physical strength, stamina and energy, boost immunity and vitality, support healthy ageing, and help manage blood sugar levels.' },
+      { q: 'What does each Shilajeet Capsule contain?', a: 'Each 500mg capsule contains 330mg of pure Shilajeet Extract (Asphaltum punjabianum), along with Starch Micro Crystalline (100mg) and Cellulose Powder (70mg) as excipients.' },
+      { q: 'Is Shilajeet Capsule safe for daily use?', a: 'Yes, it is designed for daily use to support stamina and vitality. Consult an Ayurvedic physician for dosage specific to your health condition.' },
+      { q: 'Does Shilajeet help with diabetes?', a: 'Shilajeet is traditionally used to help support healthy blood sugar levels, in addition to its benefits for strength, immunity and anti-ageing.' },
+      { q: 'Is Himayu Shilajeet Capsule GMP certified?', a: 'Yes, it is manufactured under GMP-certified conditions and marketed by Himayu Care, Dehradun.' },
+    ],
+    shopifyHandle: 'himayu-shilajeet-capsule',
+    keywords: ['shilajeet capsule', 'shilajit capsule', 'शिलाजीत कैप्सूल', 'himayu shilajeet', 'pure himalayan shilajeet', 'shilajeet for strength and stamina', 'ayurvedic shilajeet capsule', 'shilajeet for immunity', 'shilajeet price'],
+    image: '/shilajeet.jpg',
+  },
 ];
 
 export function getMedicinePage(slug: string): MedicinePage | null {
