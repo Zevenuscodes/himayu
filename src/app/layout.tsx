@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     template: '%s | Himayu Care',
   },
   description: 'GMP-certified classical Ayurvedic medicines — Arks, Kwaths, Chyawanprash and herbal kits made from pure Himalayan herbs. Trusted by 2000+ patients across India.',
-  keywords: 'ayurvedic medicine online, buy ayurvedic medicine india, dashmool ark, kasni ark, shadangpaaniya kwath, chyawanprash, pilolin piles kit, GMP certified ayurveda, himalayan herbs, ayurvedic medicine dehradun, phalatrikadi kwath, punarnava ark, tulsi ark, makoy ark, herbal medicine india',
+  keywords: 'ayurvedic medicine online, buy ayurvedic medicine india, dashmool ark, kasni ark, shadangpaaniya kwath, chyawanprash, pilolin piles kit, GMP certified ayurveda, himalayan herbs, ayurvedic medicine dehradun, punarnava ark, tulsi ark, makoy ark, herbal medicine india',
   authors: [{ name: 'Himayu Care', url: 'https://himayucare.com' }],
   creator: 'Himayu Care',
   publisher: 'Himayu Care',

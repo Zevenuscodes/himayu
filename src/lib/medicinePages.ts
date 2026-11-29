@@ -289,47 +289,6 @@ Punarnava Ark is particularly effective for conditions involving fluid retention
     keywords: ['punarnava ark', 'पुनर्नवा अर्क', 'punarnava', 'boerhavia diffusa', 'kidney ayurvedic medicine', 'punarnava for kidney'],
   },
   {
-    slug: 'phalatrikadi-kwath',
-    name: 'Phalatrikadi Kwath',
-    hindiName: 'फलत्रिकादि क्वाथ',
-    tagline: 'Classical Decoction for Diabetes, Fatty Liver & Renal Health',
-    category: 'Ayurvedic Classical Decoction',
-    form: 'Kwath (Decoction Powder)',
-    netWeight: '200g',
-    description: 'Classical six-herb Ayurvedic decoction for diabetes (Madhumeh), fatty liver and kidney health.',
-    longDescription: `Phalatrikadi Kwath (फलत्रिकादि क्वाथ) is a classical Ayurvedic decoction formulation widely used in the management of Diabetes mellitus (Madhumeh), liver disorders and kidney conditions. The name "Phalatrikadi" refers to the three primary fruits (Phala Trikadi) — Haritaki, Vibhitaki and Amalaki — which form the base of this formulation, supplemented by additional herbs for enhanced therapeutic action.
-
-This kwath is prepared as a decoction powder — you soak the powder in water overnight, boil it down to one-quarter volume, filter and drink. This traditional preparation method extracts the maximum therapeutic potential from the herbs and ensures excellent bioavailability.
-
-Phalatrikadi Kwath works by balancing blood sugar levels, supporting liver detoxification and improving kidney function. It is particularly effective when combined with diet modification and regular exercise as part of an integrated diabetes management approach.`,
-    benefits: [
-      'Diabetes mellitus (Madhumeh) — blood sugar management',
-      'Liver disease & fatty liver',
-      'Renal disease & kidney support',
-      'Constipation & bowel regulation',
-      'Vrikka (kidney) dosha',
-      'Obesity & metabolic disorders',
-    ],
-    ingredients: [
-      { name: 'Haritaki', latin: 'Terminalia chebula', quantity: '12.5g' },
-      { name: 'Vibhitaki', latin: 'Terminalia bellirica', quantity: '12.5g' },
-      { name: 'Amalaki', latin: 'Emblica Officinalis', quantity: '12.5g' },
-      { name: 'Guduchi', latin: 'Tinospora cordifolia', quantity: '12.5g' },
-      { name: 'Vasa', latin: 'Adhatoda Vasica', quantity: '12.5g' },
-      { name: 'Neem', latin: 'Azadirachta indica', quantity: '12.5g' },
-      { name: 'Katuki', latin: 'Picrorhiza Kurroa', quantity: '12.5g' },
-      { name: 'Chirata', latin: 'Swertia Chirata', quantity: '12.5g' },
-    ],
-    dosage: 'Soak 5g of Phalatrikadi Kwath powder in 200ml of water for 8 hours (overnight). Boil the soaked mixture until only 50ml (one-quarter) remains. Filter and drink warm on an empty stomach in the morning. Or as directed by your Ayurvedic physician.',
-    faqs: [
-      { q: 'Is Phalatrikadi Kwath good for diabetes?', a: 'Yes, Phalatrikadi Kwath is a classical Ayurvedic formulation used in the management of diabetes mellitus (Madhumeh). It helps regulate blood sugar and supports metabolic health.' },
-      { q: 'How do I prepare Phalatrikadi Kwath?', a: 'Soak 5g in 200ml water overnight. Boil until 50ml remains. Filter and drink warm. This is the classical decoction preparation method.' },
-      { q: 'Can I take Phalatrikadi Kwath alongside my diabetes medication?', a: 'Please consult your physician before combining with diabetes medication as it may affect blood sugar levels synergistically.' },
-    ],
-    shopifyHandle: 'phalatrikadi-kwath',
-    keywords: ['phalatrikadi kwath', 'फलत्रिकादि क्वाथ', 'phalatrikadi', 'ayurvedic medicine for diabetes', 'madhumeh ayurveda', 'diabetes kwath', 'phaltrikadi kwath kamala', 'jaundice ayurvedic kwath'],
-  },
-  {
     slug: 'trinpanchmool-kwath',
     name: 'Trinpanchmool Kwath',
     hindiName: 'तृण पंचमूल क्वाथ',

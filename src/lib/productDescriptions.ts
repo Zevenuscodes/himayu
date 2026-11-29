@@ -107,34 +107,6 @@ const catalogue: { keywords: string[]; info: ProductInfo }[] = [
     },
   },
   {
-    keywords: ['phalatrikadi', 'phaltrikadi', 'phala trikadi', 'phalatrikadi kwath', 'phaltrikadi kwath', 'फलत्रिकादि', 'फ़लत्रिकादि', 'मधुमेह'],
-    info: {
-      short: 'Classical decoction for diabetes, fatty liver & renal health.',
-      description:
-        'Phalatrikadi Kwath (Madhumeh) is a classical Ayurvedic decoction (Kwath) used in the management of Diabetes mellitus, Liver disease, Fatty liver, Renal disease and Constipation. Direction: Soak 5gm in 200ml water for 8 hours, boil till ¼ remains, filter and drink after filtering or as advised by physician.',
-      benefits: [
-        'Diabetes mellitus (Madhumeh)',
-        'Liver disease & fatty liver',
-        'Renal disease & kidney support',
-        'Constipation & bowel regulation',
-        'Vrikka (kidney) dosha',
-      ],
-      ingredients: [
-        { name: 'Haritaki', latin: 'Terminalia chebula', quantity: '12.5g' },
-        { name: 'Vibhitaki', latin: 'Terminalia bellirica', quantity: '12.5g' },
-        { name: 'Amalaki', latin: 'Emblica Officinalis', quantity: '12.5g' },
-        { name: 'Guduchi', latin: 'Tinospora cordifolia', quantity: '12.5g' },
-        { name: 'Vasa', latin: 'Adhatoda Vasica', quantity: '12.5g' },
-        { name: 'Neem', latin: 'Azadirachta indica', quantity: '12.5g' },
-        { name: 'Katuki', latin: 'Picrorhiza Kurroa', quantity: '12.5g' },
-        { name: 'Chirata', latin: 'Swertia Chirata', quantity: '12.5g' },
-      ],
-      netWeight: '200g',
-      form: 'Kwath (Decoction Powder)',
-      category: 'Ayurvedic Classical Decoction',
-    },
-  },
-  {
     keywords: ['pilolin', 'पाइलोलिन', 'piles', 'pile'],
     info: {
       short: 'Complete Ayurvedic kit (Capsule + Oil + Powder) for piles relief.',

@@ -8,7 +8,7 @@ export const revalidate = 60;
 export const metadata: Metadata = {
   title: 'Buy Ayurvedic Medicines Online — GMP Certified | Himayu Care',
   description: 'Shop GMP-certified classical Ayurvedic medicines online — Arks, Kwaths, Chyawanprash, herbal kits and Tail made from pure Himalayan herbs. Free doctor consultation on orders above ₹2000. Trusted by 2000+ patients across India.',
-  keywords: 'buy ayurvedic medicine online, ayurvedic medicine online india, ayurvedic ark, kwath powder, shadangpaaniya, kasni ark, dashmool ark, phalatrikadi kwath, chyawanprash, pilolin piles kit, ayurvedic medicine for piles, ayurvedic medicine for joint pain, ayurvedic medicine dehradun',
+  keywords: 'buy ayurvedic medicine online, ayurvedic medicine online india, ayurvedic ark, kwath powder, shadangpaaniya, kasni ark, dashmool ark, chyawanprash, pilolin piles kit, ayurvedic medicine for piles, ayurvedic medicine for joint pain, ayurvedic medicine dehradun',
   alternates: { canonical: '/products' },
 };
 
