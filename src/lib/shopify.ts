@@ -21,6 +21,12 @@ async function shopifyFetch<T>({ query, variables }: { query: string; variables?
 
 // ─── Products ───────────────────────────────────────────────────────────────
 
+// Products discontinued/removed from the site but possibly still present in Shopify.
+const HIDDEN_PRODUCT_PATTERN = /shir(i|a?)shadi/i;
+export function isHiddenProduct(title: string): boolean {
+  return HIDDEN_PRODUCT_PATTERN.test(title);
+}
+
 export async function getAllProducts() {
   const data = await shopifyFetch<{ products: { edges: { node: ShopifyProduct }[] } }>({
     query: `{
@@ -43,7 +49,7 @@ export async function getAllProducts() {
       }
     }`,
   });
-  return data.products.edges.map((e) => e.node);
+  return data.products.edges.map((e) => e.node).filter((p) => !isHiddenProduct(p.title));
 }
 
 export async function getProductByHandle(handle: string) {

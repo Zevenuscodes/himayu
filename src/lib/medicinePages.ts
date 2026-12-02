@@ -368,43 +368,6 @@ Himayu Care's Trinpanchmool Kwath is prepared under GMP-certified conditions by 
     keywords: ['trinpanchmool kwath', 'तृण पंचमूल क्वाथ', 'trin panchmool', 'kidney ayurvedic medicine', 'urinary ayurvedic kwath', 'gynaecological ayurveda'],
   },
   {
-    slug: 'shirishadi-kwath',
-    name: 'Shirishadi Kwath',
-    hindiName: 'शिरीषादि क्वाथ',
-    tagline: 'Classical Decoction for Allergies, Asthma & Respiratory Conditions',
-    category: 'Ayurvedic Classical Decoction',
-    form: 'Kwath (Decoction Powder)',
-    netWeight: '200g',
-    description: 'Four-herb Ayurvedic decoction for allergic rhinitis, sinusitis, bronchial asthma and urticaria — referenced in Sushruta Samhita.',
-    longDescription: `Shirishadi Kwath (शिरीषादि क्वाथ) is a classical Ayurvedic decoction formulation referenced in Sushruta Samhita, traditionally used for allergic and respiratory conditions. The formulation derives its name from Shirish (Albizia lebbeck) — one of Ayurveda's most potent anti-allergic herbs, known for its ability to desensitise the body to allergens and reduce hypersensitivity reactions.
-
-Combined with Mulethi (Glycyrrhiza glabra), Chotikateri (Solanum surattense) and Vasa (Adhatoda vasica), Shirishadi Kwath creates a powerful anti-allergic, bronchodilatory and expectorant combination that addresses the root cause of allergic conditions — not just the symptoms.
-
-Himayu Care's Shirishadi Kwath is prepared under GMP-certified conditions by Hans Herbals Pvt. Ltd., Haridwar.`,
-    benefits: [
-      'Allergic rhinitis and sinusitis',
-      'Bronchial asthma and breathlessness',
-      'Cough — chronic and acute',
-      'Urticaria (hives) and allergic skin disease',
-      'Sheetapitta (cold urticaria)',
-      'Respiratory hypersensitivity conditions',
-    ],
-    ingredients: [
-      { name: 'Shirish', latin: 'Albizia lebbock', quantity: '25% each' },
-      { name: 'Mulethi', latin: 'Glycyrrhiza glabra', quantity: '25% each' },
-      { name: 'Chotikateri', latin: 'Solanum surattense', quantity: '25% each' },
-      { name: 'Vasa', latin: 'Adhatoda vasica', quantity: '25% each' },
-    ],
-    dosage: 'Soak 5g of Shirishadi Kwath powder in 200ml of water for 8 hours. Boil until one-quarter remains. Filter and drink warm, or as directed by your Ayurvedic physician.',
-    faqs: [
-      { q: 'What is Shirishadi Kwath used for?', a: 'Shirishadi Kwath is used for allergic conditions including rhinitis, sinusitis, bronchial asthma, urticaria and allergic skin disease. It is one of Ayurveda\'s most effective anti-allergy formulations.' },
-      { q: 'Is Shirishadi Kwath good for asthma?', a: 'Yes, Shirishadi Kwath contains Vasa (Adhatoda vasica) and Mulethi which are classical bronchodilators and expectorants, making it highly effective for bronchial asthma.' },
-      { q: 'Can Shirishadi Kwath help with skin allergies?', a: 'Yes, particularly Shirish (Albizia lebbeck) is known for its powerful anti-allergic properties that help with urticaria and allergic skin conditions.' },
-    ],
-    shopifyHandle: 'shirishadi-kwath',
-    keywords: ['shirishadi kwath', 'शिरीषादि क्वाथ', 'shirishadi', 'allergy ayurvedic medicine', 'asthma ayurveda', 'rhinitis sinusitis ayurvedic treatment', 'shirish kwath'],
-  },
-  {
     slug: 'mansyadi-kwath',
     name: 'Mansyadi Kwath',
     hindiName: 'मांस्यादि क्वाथ',

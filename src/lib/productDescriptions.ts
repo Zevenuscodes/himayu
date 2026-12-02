@@ -227,30 +227,6 @@ const catalogue: { keywords: string[]; info: ProductInfo }[] = [
     },
   },
   {
-    keywords: ['shirishadi kwath', 'shirishadi', 'शिरीषादि', 'shirshadhi'],
-    info: {
-      short: 'Four-herb decoction for allergic rhinitis, sinusitis, asthma and urticaria.',
-      description:
-        'Shirishadi Kwath is a classical Ayurvedic formulation (Sushruta Samhita) for allergic and respiratory conditions including rhinitis, sinusitis, bronchial asthma, cough and urticaria. Direction: Soak 5gm in 200ml water for 8 hours, boil till ¼ remains, filter and drink or as advised by physician.',
-      benefits: [
-        'Allergic rhinitis and sinusitis',
-        'Bronchial asthma',
-        'Cough — acute and chronic',
-        'Urticaria and allergic skin disease',
-        'Sheetapitta (cold urticaria)',
-      ],
-      ingredients: [
-        { name: 'Shirish', latin: 'Albizia lebbock', quantity: '25% each' },
-        { name: 'Mulethi', latin: 'Glycyrrhiza glabra', quantity: '25% each' },
-        { name: 'Chotikateri', latin: 'Solanum surattense', quantity: '25% each' },
-        { name: 'Vasa', latin: 'Adhatoda vasica', quantity: '25% each' },
-      ],
-      netWeight: '200g',
-      form: 'Kwath (Decoction Powder)',
-      category: 'Ayurvedic Classical Decoction',
-    },
-  },
-  {
     keywords: ['maharasnadi kwath', 'maharasnadi', 'महारास्नादि', 'maharshidhi', 'maha rasnadi'],
     info: {
       short: 'Classical 25-herb decoction for arthritis, Parkinson\'s, sciatica & Vata disorders.',
