@@ -3,6 +3,10 @@ import Image from 'next/image';
 import { ShopifyProduct } from '@/lib/shopify';
 import { getProductInfo } from '@/lib/productDescriptions';
 
+function normalizeTitle(title: string) {
+  return title.replace(/phala?\s*trikadi/gi, 'Phalatrikadi');
+}
+
 export default function ProductCard({ product }: { product: ShopifyProduct }) {
   const image = product.images.edges[0]?.node;
   const salePrice = parseFloat(product.priceRange.minVariantPrice.amount);
@@ -12,7 +16,7 @@ export default function ProductCard({ product }: { product: ShopifyProduct }) {
   const shortDesc = product.description || info?.short || '';
   const isKwath = /kwath/i.test(product.title);
   const isArk = /ark/i.test(product.title);
-  const displayTitle = product.title;
+  const displayTitle = normalizeTitle(product.title);
   const autoCategory = info?.category
     ?? (isKwath ? 'Ayurvedic Classical Decoction' : isArk ? 'Ayurvedic Ark Formulation' : null);
 

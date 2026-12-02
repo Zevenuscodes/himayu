@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getProductByHandle, getAllProducts, isHiddenProduct } from '@/lib/shopify';
+import { getProductByHandle, getAllProducts } from '@/lib/shopify';
 import { getProductInfo, productMatchesQuery } from '@/lib/productDescriptions';
 import { medicinePages } from '@/lib/medicinePages';
 import { notFound, redirect } from 'next/navigation';
@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { handle } = await params;
   try {
     const product = await getProductByHandle(handle);
-    if (!product || isHiddenProduct(product.title)) return {};
+    if (!product) return {};
     const info = getProductInfo(product.title);
     const image = product.images.edges[0]?.node.url;
     const desc = info?.short
@@ -56,10 +56,6 @@ export default async function ProductPage({ params }: Props) {
   try {
     product = await getProductByHandle(handle);
   } catch {
-    notFound();
-  }
-
-  if (product && isHiddenProduct(product.title)) {
     notFound();
   }
 
