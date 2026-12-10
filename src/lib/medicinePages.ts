@@ -322,7 +322,7 @@ Himayu Care's Phalatrikadi Kwath is manufactured by Gurukul Ayurved Pharmacy, Gu
       { q: 'How do I prepare Phalatrikadi Kwath?', a: 'Soak 5g in 200ml water overnight. Boil until 50ml remains. Filter and drink warm. This is the classical decoction preparation method.' },
       { q: 'Can I take Phalatrikadi Kwath alongside my diabetes medication?', a: 'Please consult your physician before combining with diabetes medication as it may affect blood sugar levels synergistically.' },
     ],
-    shopifyHandle: 'phalatrikadi-kwath',
+    shopifyHandle: 'falitrikadi-kwath-madhumeh',
     keywords: ['phalatrikadi kwath', 'फलत्रिकादि क्वाथ', 'phalatrikadi', 'ayurvedic medicine for diabetes', 'madhumeh ayurveda', 'diabetes kwath', 'phaltrikadi kwath kamala', 'jaundice ayurvedic kwath'],
   },
   {
