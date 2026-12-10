@@ -107,27 +107,45 @@ const catalogue: { keywords: string[]; info: ProductInfo }[] = [
     },
   },
   {
-    keywords: ['phalatrikadi', 'phaltrikadi', 'phala trikadi', 'phalatrikadi kwath', 'phaltrikadi kwath', 'फलत्रिकादि', 'फ़लत्रिकादि', 'मधुमेह'],
+    // Phalatrikadi Kwath (Kamala) — a separate Shopify SKU from the Madhumeh variant below.
+    // No verified ingredient label for this variant yet, so `ingredients` is left unset
+    // rather than guessed — do not copy the Madhumeh ingredient list here.
+    keywords: ['phalatrikadi kwath (kamala)', 'phaltrikadi kwath kamala', 'phalatrikadi kamala', 'kamala'],
     info: {
-      short: 'Classical decoction for diabetes, fatty liver & renal health.',
+      short: 'Classical decoction for jaundice (Kamala), anaemia & digestion.',
       description:
-        'Phalatrikadi Kwath (Madhumeh) is a classical Ayurvedic decoction (Kwath) used in the management of Diabetes mellitus, Liver disease, Fatty liver, Renal disease and Constipation. Direction: Soak 5gm in 200ml water for 8 hours, boil till ¼ remains, filter and drink after filtering or as advised by physician.',
+        'Phalatrikadi Kwath (Kamala) is a traditional Ayurvedic decoction beneficial for anaemia, jaundice (Kamala), obesity and digestive disorders. Direction: Soak 5gm in 200ml water for 8 hours, boil till ¼ remains, filter and drink or as advised by physician.',
+      benefits: [
+        'Jaundice (Kamala) and liver conditions',
+        'Anaemia (blood deficiency)',
+        'Weight management',
+        'Improves digestion and appetite',
+      ],
+      netWeight: '200g',
+      form: 'Kwath (Decoction Powder)',
+      category: 'Ayurvedic Classical Decoction',
+    },
+  },
+  {
+    // Phalatrikadi Kwath (Madhumeh) — ingredients verified against the actual package label.
+    keywords: ['phalatrikadi', 'phaltrikadi', 'phala trikadi', 'phalatrikadi kwath', 'phaltrikadi kwath', 'फलत्रिकादि', 'फ़लत्रिकादि', 'मधुमेह', 'madhumeh'],
+    info: {
+      short: 'Classical decoction for diabetes (Madhumeh), liver disorders, kidney dosha & constipation.',
+      description:
+        'Phalatrikadi Kwath (Madhumeh) is a classical Ayurvedic decoction used in the management of Diabetes mellitus, Liver disorders, Kidney (Vrikka) dosha and Constipation. Direction: Soak 5gm in 200ml water for 8 hours, boil till ¼ remains, drink after filtering or as advised by physician.',
       benefits: [
         'Diabetes mellitus (Madhumeh)',
-        'Liver disease & fatty liver',
-        'Renal disease & kidney support',
+        'Liver disorders',
+        'Kidney (Vrikka) dosha',
         'Constipation & bowel regulation',
-        'Vrikka (kidney) dosha',
       ],
       ingredients: [
-        { name: 'Haritaki', latin: 'Terminalia chebula', quantity: '12.5g' },
-        { name: 'Vibhitaki', latin: 'Terminalia bellirica', quantity: '12.5g' },
-        { name: 'Amalaki', latin: 'Emblica Officinalis', quantity: '12.5g' },
-        { name: 'Guduchi', latin: 'Tinospora cordifolia', quantity: '12.5g' },
-        { name: 'Vasa', latin: 'Adhatoda Vasica', quantity: '12.5g' },
-        { name: 'Neem', latin: 'Azadirachta indica', quantity: '12.5g' },
-        { name: 'Katuki', latin: 'Picrorhiza Kurroa', quantity: '12.5g' },
-        { name: 'Chirata', latin: 'Swertia Chirata', quantity: '12.5g' },
+        { name: 'Haritaki', latin: 'Terminalia chebula', quantity: '16.67g per 100g' },
+        { name: 'Vibhitaki', latin: 'Terminalia bellarica', quantity: '16.67g per 100g' },
+        { name: 'Amalaki', latin: 'Emblica Officinalis', quantity: '16.67g per 100g' },
+        { name: 'Daruharidra', latin: 'Berberis aristata', quantity: '16.67g per 100g' },
+        { name: 'Indrayan', latin: 'Citrullus colocynthis', quantity: '16.67g per 100g' },
+        { name: 'Nagarmotha', latin: 'Cyperus rotundus', quantity: '16.67g per 100g' },
       ],
       netWeight: '200g',
       form: 'Kwath (Decoction Powder)',
