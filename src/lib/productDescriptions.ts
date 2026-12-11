@@ -108,8 +108,6 @@ const catalogue: { keywords: string[]; info: ProductInfo }[] = [
   },
   {
     // Phalatrikadi Kwath (Kamala) — a separate Shopify SKU from the Madhumeh variant below.
-    // No verified ingredient label for this variant yet, so `ingredients` is left unset
-    // rather than guessed — do not copy the Madhumeh ingredient list here.
     keywords: ['phalatrikadi kwath (kamala)', 'phaltrikadi kwath kamala', 'phalatrikadi kamala', 'kamala'],
     info: {
       short: 'Classical decoction for jaundice (Kamala), anaemia & digestion.',
@@ -120,6 +118,16 @@ const catalogue: { keywords: string[]; info: ProductInfo }[] = [
         'Anaemia (blood deficiency)',
         'Weight management',
         'Improves digestion and appetite',
+      ],
+      ingredients: [
+        { name: 'Haritaki', latin: 'Terminalia chebula', quantity: '12.5g' },
+        { name: 'Vibhitaki', latin: 'Terminalia bellirica', quantity: '12.5g' },
+        { name: 'Amalaki', latin: 'Emblica Officinalis', quantity: '12.5g' },
+        { name: 'Guduchi', latin: 'Tinospora cordifolia', quantity: '12.5g' },
+        { name: 'Vasa', latin: 'Adhatoda Vasica', quantity: '12.5g' },
+        { name: 'Neem', latin: 'Azadirachta indica', quantity: '12.5g' },
+        { name: 'Katuki', latin: 'Picrorhiza Kurroa', quantity: '12.5g' },
+        { name: 'Chirata', latin: 'Swertia Chirata', quantity: '12.5g' },
       ],
       netWeight: '200g',
       form: 'Kwath (Decoction Powder)',
