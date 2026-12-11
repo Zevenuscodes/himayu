@@ -8,6 +8,7 @@ interface Variant {
   title: string;
   availableForSale: boolean;
   price: { amount: string; currencyCode: string };
+  compareAtPrice: { amount: string } | null;
   selectedOptions: { name: string; value: string }[];
 }
 
@@ -34,7 +35,10 @@ export default function ProductActions({ variants, options }: Props) {
   ) ?? variants[0];
 
   const salePrice = parseFloat(matchedVariant?.price?.amount ?? '0');
-  const mrpPrice = Math.round(salePrice / 0.9);
+  const realCompareAt = parseFloat(matchedVariant?.compareAtPrice?.amount ?? '0');
+  const hasRealDiscount = realCompareAt > salePrice;
+  const mrpPrice = hasRealDiscount ? realCompareAt : Math.round(salePrice / 0.9);
+  const discountPercent = hasRealDiscount ? Math.round((1 - salePrice / realCompareAt) * 100) : 10;
   const currency = matchedVariant?.price?.currencyCode ?? 'INR';
 
   return (
@@ -42,7 +46,7 @@ export default function ProductActions({ variants, options }: Props) {
 
       {/* Dynamic price — updates with variant selection */}
       <div className="flex items-center gap-3 flex-wrap">
-        <span className="inline-block bg-red-500 text-white text-xs font-bold px-2.5 py-1 rounded-full">10% OFF</span>
+        <span className="inline-block bg-red-500 text-white text-xs font-bold px-2.5 py-1 rounded-full">{discountPercent}% OFF</span>
         <span className="text-xl sm:text-2xl font-bold text-[#2c2c2c]">{currency} {salePrice.toFixed(2)}</span>
         <span className="text-base text-[#aaa] line-through">{currency} {mrpPrice}</span>
       </div>

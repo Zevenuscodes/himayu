@@ -40,6 +40,9 @@ export async function getAllProducts() {
             priceRange {
               minVariantPrice { amount currencyCode }
             }
+            variants(first: 1) {
+              edges { node { compareAtPrice { amount } } }
+            }
             images(first: 1) {
               edges { node { url altText } }
             }
@@ -64,6 +67,7 @@ export async function getProductByHandle(handle: string) {
             node {
               id title availableForSale
               price { amount currencyCode }
+              compareAtPrice { amount }
               selectedOptions { name value }
             }
           }
@@ -230,6 +234,7 @@ export interface ShopifyProduct {
   handle: string;
   description: string;
   priceRange: { minVariantPrice: { amount: string; currencyCode: string } };
+  variants: { edges: { node: { compareAtPrice: { amount: string } | null } }[] };
   images: { edges: { node: { url: string; altText: string | null } }[] };
   tags: string[];
 }
@@ -242,6 +247,7 @@ export interface ShopifyProductDetail extends ShopifyProduct {
         title: string;
         availableForSale: boolean;
         price: { amount: string; currencyCode: string };
+        compareAtPrice: { amount: string } | null;
         selectedOptions: { name: string; value: string }[];
       };
     }[];

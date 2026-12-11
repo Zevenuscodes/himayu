@@ -10,7 +10,10 @@ function normalizeTitle(title: string) {
 export default function ProductCard({ product }: { product: ShopifyProduct }) {
   const image = product.images.edges[0]?.node;
   const salePrice = parseFloat(product.priceRange.minVariantPrice.amount);
-  const mrpPrice = Math.round(salePrice / 0.9);
+  const realCompareAt = parseFloat(product.variants.edges[0]?.node.compareAtPrice?.amount ?? '0');
+  const hasRealDiscount = realCompareAt > salePrice;
+  const mrpPrice = hasRealDiscount ? realCompareAt : Math.round(salePrice / 0.9);
+  const discountPercent = hasRealDiscount ? Math.round((1 - salePrice / realCompareAt) * 100) : 10;
   const currency = product.priceRange.minVariantPrice.currencyCode;
   const info = getProductInfo(product.title);
   const shortDesc = product.description || info?.short || '';
@@ -37,7 +40,7 @@ export default function ProductCard({ product }: { product: ShopifyProduct }) {
           </div>
         )}
         <span className="absolute top-3 left-3 bg-red-500 text-white text-[11px] font-bold px-2.5 py-1 rounded-full">
-          10% OFF
+          {discountPercent}% OFF
         </span>
         {product.tags.includes('bestseller') && (
           <span className="absolute top-3 left-3 bg-[#4a7c59] text-white text-[11px] font-medium px-2.5 py-1 rounded-full">
